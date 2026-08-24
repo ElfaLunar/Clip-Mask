@@ -11,13 +11,22 @@
       padding: 0;
     }
 
+    /* Rolagem suave na página */
+    html {
+      scroll-behavior: smooth;
+      /* Habilita o efeito de encaixe da rolagem no container principal */
+      scroll-snap-type: y mandatory;
+    }
+
     body {
       font-family: 'Times New Roman', Times, serif;
       background-color: #ffffff;
       color: #333333;
       text-align: center;
+      overflow-x: hidden;
     }
 
+    /* Cada seção ocupa a tela inteira com animação de encaixe */
     .card {
       min-height: 100vh;
       display: flex;
@@ -25,6 +34,9 @@
       justify-content: center;
       align-items: center;
       padding: 40px 20px;
+      /* Faz com que a tela trave exatamente no início de cada cidade ao rolar */
+      scroll-snap-align: start;
+      scroll-snap-stop: always;
     }
 
     .title {
@@ -34,15 +46,16 @@
       text-transform: uppercase;
       line-height: 1;
       
-      /* Efeito de preenchimento com imagem */
+      /* Efeito de preenchimento do texto com imagem */
       background-size: cover;
       background-position: center;
+      background-attachment: fixed; /* Adiciona efeito leve de movimento/parallax */
       -webkit-background-clip: text;
       background-clip: text;
       color: transparent;
     }
 
-    /* Imagens de fundo para cada cidade */
+    /* Imagens de fundo aplicadas no texto de cada cidade */
     .tokyo .title {
       background-image: url('https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=1600&q=80');
     }
