@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Destinos - Japão</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Times New Roman', Times, serif;
+      background-color: #ffffff;
+      color: #333333;
+      text-align: center;
+    }
+
+    .card {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 40px 20px;
+    }
+
+    .title {
+      font-size: clamp(5rem, 15vw, 12rem);
+      font-weight: 900;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      line-height: 1;
+      
+      /* Efeito de preenchimento com imagem */
+      background-size: cover;
+      background-position: center;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    /* Imagens de fundo para cada cidade */
+    .tokyo .title {
+      background-image: url('https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=1600&q=80');
+    }
+
+    .izumo .title {
+      background-image: url('https://images.unsplash.com/photo-1578637387939-43c525550085?auto=format&fit=crop&w=1600&q=80');
+    }
+
+    .kyoto .title {
+      background-image: url('https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1600&q=80');
+    }
+
+    .yamagata .title {
+      background-image: url('https://images.unsplash.com/photo-1503899036084-c55cdd92da26?auto=format&fit=crop&w=1600&q=80');
+    }
+
+    .description {
+      max-width: 750px;
+      margin: 25px auto;
+      font-size: 0.95rem;
+      line-height: 1.6;
+      color: #555555;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 8px 20px;
+      border: 1px solid #333333;
+      background: transparent;
+      color: #333333;
+      text-decoration: none;
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .btn:hover {
+      background-color: #333333;
+      color: #ffffff;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TÓQUIO -->
+  <section class="card tokyo">
+    <h1 class="title">TOKYO</h1>
+    <p class="description">
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ela doloremsque inventore blanditiis autem sed dignissimos tempora in suscipit. Libero repudiandae nihil obcaecati tenetur aliquam molestias esse sunt architecto eaque doloremsque, voluptate non?
+    </p>
+    <a href="#" class="btn">Read More</a>
+  </section>
+
+  <!-- IZUMO -->
+  <section class="card izumo">
+    <h1 class="title">IZUMO</h1>
+    <p class="description">
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ela doloremsque inventore blanditiis autem sed dignissimos tempora in suscipit. Libero repudiandae nihil obcaecati tenetur aliquam molestias esse sunt architecto eaque doloremsque, voluptate non?
+    </p>
+    <a href="#" class="btn">Read More</a>
+  </section>
+
+  <!-- QUIOTO -->
+  <section class="card kyoto">
+    <h1 class="title">KYOTO</h1>
+    <p class="description">
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ela doloremsque inventore blanditiis autem sed dignissimos tempora in suscipit. Libero repudiandae nihil obcaecati tenetur aliquam molestias esse sunt architecto eaque doloremsque, voluptate non?
+    </p>
+    <a href="#" class="btn">Read More</a>
+  </section>
+
+  <!-- YAMAGATA -->
+  <section class="card yamagata">
+    <h1 class="title">YAMAGATA</h1>
+    <p class="description">
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ela doloremsque inventore blanditiis autem sed dignissimos tempora in suscipit. Libero repudiandae nihil obcaecati tenetur aliquam molestias esse sunt architecto eaque doloremsque, voluptate non?
+    </p>
+    <a href="#" class="btn">Read More</a>
+  </section>
+
+</body>
+</html>
